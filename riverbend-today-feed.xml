@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Riverbend Today</title>
+<link>https://riverbendtoday.example/</link>
+<description>Local news, food, culture and sport from Riverbend. Demo content, all fictional.</description>
+<language>en</language>
+<lastBuildDate>Tue, 01 Dec 2026 09:00:00 +0000</lastBuildDate>
+<image><url>https://picsum.photos/seed/riverbend-logo/144/144</url><title>Riverbend Today</title><link>https://riverbendtoday.example/</link></image>
+<item>
+<title>New riverside bike path opens to cyclists this weekend</title>
+<link>https://riverbendtoday.example/city/bike-path</link>
+<guid isPermaLink="false">riverbend-bike-path</guid>
+<description>The 4.2-kilometre path links the Old Town bridge with Willow Park and adds lighting, benches and two bike repair stations along the water.</description>
+<dc:creator>Ana Marić</dc:creator>
+<category>City</category>
+<pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-bike-path/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-bike-path/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Old Town bakery wins national bread award for the second year</title>
+<link>https://riverbendtoday.example/food/bakery</link>
+<guid isPermaLink="false">riverbend-bakery</guid>
+<description>Hearth &amp; Grain took first place for its sourdough rye, beating more than 300 entries from across the country.</description>
+<dc:creator>Luka Horvat</dc:creator>
+<category>Food</category>
+<pubDate>Tue, 01 Dec 2026 04:43:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-bakery/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-bakery/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>City marathon breaks record with 12,000 runners at the start</title>
+<link>https://riverbendtoday.example/sport/marathon</link>
+<guid isPermaLink="false">riverbend-marathon</guid>
+<description>Organisers say this year's race drew runners from 41 countries, and the half-marathon sold out in under a week.</description>
+<dc:creator>Petra Novak</dc:creator>
+<category>Sport</category>
+<pubDate>Tue, 01 Dec 2026 01:26:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-marathon/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-marathon/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Summer music festival announces full lineup and a new stage</title>
+<link>https://riverbendtoday.example/culture/festival</link>
+<guid isPermaLink="false">riverbend-festival</guid>
+<description>Riverbend Sounds returns to the harbour in July with 38 acts and a new stage dedicated to local bands.</description>
+<dc:creator>Marko Jurić</dc:creator>
+<category>Culture</category>
+<pubDate>Mon, 30 Nov 2026 22:09:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-festival/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-festival/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Central library launches free coding classes for teens</title>
+<link>https://riverbendtoday.example/education/library</link>
+<guid isPermaLink="false">riverbend-library</guid>
+<description>The eight-week course runs on Saturday mornings and covers web basics, simple games and a final group project.</description>
+<dc:creator>Ivana Kovač</dc:creator>
+<category>Education</category>
+<pubDate>Mon, 30 Nov 2026 18:52:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-library/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-library/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Farmers market moves to the harbour every Saturday morning</title>
+<link>https://riverbendtoday.example/city/market</link>
+<guid isPermaLink="false">riverbend-market</guid>
+<description>More than 60 local producers will set up stalls along the promenade from 7 a.m., with free parking until noon.</description>
+<dc:creator>Ana Marić</dc:creator>
+<category>City</category>
+<pubDate>Mon, 30 Nov 2026 15:35:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-market/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-market/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Five autumn hikes within an hour of the city centre</title>
+<link>https://riverbendtoday.example/outdoors/hikes</link>
+<guid isPermaLink="false">riverbend-hikes</guid>
+<description>From the ridge trail above Stonebrook to the lakeside loop at Elm Hollow, these routes suit every level.</description>
+<dc:creator>Tomislav Babić</dc:creator>
+<category>Outdoors</category>
+<pubDate>Mon, 30 Nov 2026 12:18:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-hikes/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-hikes/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>New café brings specialty coffee to the waterfront</title>
+<link>https://riverbendtoday.example/food/cafe</link>
+<guid isPermaLink="false">riverbend-cafe</guid>
+<description>Tide Coffee roasts its beans on site and serves breakfast all day in a converted boathouse.</description>
+<dc:creator>Luka Horvat</dc:creator>
+<category>Food</category>
+<pubDate>Mon, 30 Nov 2026 09:01:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-cafe/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-cafe/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Night tram service extended until 2 a.m. on weekends</title>
+<link>https://riverbendtoday.example/city/tram</link>
+<guid isPermaLink="false">riverbend-tram</guid>
+<description>Lines 2 and 5 will run every 20 minutes on Friday and Saturday nights starting next month.</description>
+<dc:creator>Petra Novak</dc:creator>
+<category>City</category>
+<pubDate>Mon, 30 Nov 2026 05:44:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-tram/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-tram/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Riverbend Museum opens a hands-on science wing</title>
+<link>https://riverbendtoday.example/culture/museum</link>
+<guid isPermaLink="false">riverbend-museum</guid>
+<description>The new wing has 40 interactive exhibits, a small planetarium and a workshop space for school groups.</description>
+<dc:creator>Ivana Kovač</dc:creator>
+<category>Culture</category>
+<pubDate>Mon, 30 Nov 2026 02:27:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-museum/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-museum/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Riverbend Rivers clinch home advantage for the playoffs</title>
+<link>https://riverbendtoday.example/sport/basketball</link>
+<guid isPermaLink="false">riverbend-basketball</guid>
+<description>A 94–88 win over Northgate secured second place in the league with two rounds still to play.</description>
+<dc:creator>Marko Jurić</dc:creator>
+<category>Sport</category>
+<pubDate>Sun, 29 Nov 2026 23:10:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-basketball/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-basketball/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+<item>
+<title>Willow Park gets a new playground and outdoor gym</title>
+<link>https://riverbendtoday.example/city/park</link>
+<guid isPermaLink="false">riverbend-park</guid>
+<description>The renovated space includes accessible play equipment, shaded seating and a 600-metre running loop.</description>
+<dc:creator>Tomislav Babić</dc:creator>
+<category>City</category>
+<pubDate>Sun, 29 Nov 2026 19:53:00 +0000</pubDate>
+<enclosure url="https://picsum.photos/seed/riverbend-park/1200/800.jpg" type="image/jpeg" length="0"/>
+<media:content url="https://picsum.photos/seed/riverbend-park/1200/800.jpg" medium="image" type="image/jpeg" width="1200" height="800"/>
+</item>
+</channel>
+</rss>
